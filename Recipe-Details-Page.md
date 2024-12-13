@@ -14,3 +14,4 @@ Simply click on one of the recipe icons inside a choosen categorie
 5. ( Review current recipe)
 
 **details page also displays all the recipe reviews**
+![image](https://github.com/user-attachments/assets/550aa0f0-f89d-4d46-bb10-54b09f020dc4)
