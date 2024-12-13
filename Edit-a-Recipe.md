@@ -3,7 +3,7 @@
 [How to navigate to details page](https://github.com/KarolisBz/RateMyRecipe/wiki/Recipe-Details-Page#how-to-view-recipe-details)
 2. **Click Edit Button**
 ![image](https://github.com/user-attachments/assets/63c90618-2d30-448a-96f1-697cf29d43b2)
-3. **Edit recipe as if you were creating a new one**
+3. **Edit recipe as if you were creating a new one (Start at step 2)**
 * > Recipe Date cannot be updated
 * > Reviews cannot be edited or removed
 * > Current recipe details will be automatically filled in
