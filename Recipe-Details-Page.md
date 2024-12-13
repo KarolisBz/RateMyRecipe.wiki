@@ -8,4 +8,9 @@ Simply click on one of the recipe icons inside a choosen categorie
 **Recipe Detail Page Key features**
 ![image](https://github.com/user-attachments/assets/e9468e54-2818-4221-bd24-5c9c5558134c)
 View all details circled in red
-Have 3 actions ... UPDATING
+Access 3 new buttons that allow you to
+( Edit current recipe)
+( Delete current recipe)
+( Review current recipe)
+
+**details page also displays all the recipe reviews**
