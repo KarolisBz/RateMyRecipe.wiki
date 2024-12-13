@@ -2,7 +2,7 @@
 displays the information about a recipe like ingredients, instructions, images, nutrition and comments
 
 ### How to View Recipe Details
-Simply click on one of the recipe icons inside a choosen categorie
+Simply click on one of the recipe icons inside a chosen category
 ![WikiImage](https://github.com/user-attachments/assets/6b33b6ad-807a-4842-a29d-fbcc5b7cef9b)
 
 ### Recipe Detail Page Key features
